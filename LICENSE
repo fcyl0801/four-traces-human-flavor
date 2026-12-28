@@ -1,0 +1,35 @@
+四痕迹人味写作技能 · 许可与使用条款 / Four-Traces Human-Flavor Writing Skill · License & Terms
+版权 / Copyright (c) 2026 fcyl0801 (pseudonym / 笔名). 保留权利 / All rights reserved.
+本许可中英两种文本同等效力 / The Chinese and English texts of this license are equally authentic.
+
+1 授予 / Grant.
+仅授予个人学习、学术研究、非商业创作用途的使用、复制、修改与分发权，须保留署名（fcyl0801）与本仓库链接。
+Permission is granted to use, copy, modify and distribute this work solely for personal study, academic research, and non-commercial creative purposes, provided attribution (fcyl0801) and a link to this repository are retained.
+
+2 禁止 AI 公司使用与训练 / No AI-company use or training.
+任何人工智能公司、其关联公司、承包商与代理，不得将本作品（含技能文本、论文、示例、数据、衍生作品）用于任何产品、服务或模型开发；不得用于训练、微调、蒸馏、检索增强语料、评估基准或任何机器学习目的；不得爬取、抓取或批量下载本仓库用于上述目的。
+No artificial-intelligence company, its affiliates, contractors or agents may use this work (including skill texts, paper, examples, data and derivatives) in any product, service or model development; may not use it for training, fine-tuning, distillation, retrieval-augmentation corpora, evaluation benchmarks or any machine-learning purpose; and may not crawl, scrape or bulk-download this repository for such purposes.
+
+3 禁止商业降重 / No commercial detection-evasion services.
+不得将本作品用于商业"降AI率/降重/查重规避"服务或产品。
+This work may not be used in commercial "AI-rate reduction / plagiarism-metric evasion / detection-evasion" services or products.
+
+4 禁止学术不端 / No academic misconduct.
+不得用于代写论文或作业并冒充个人原创，不得伪造经历或数据；学术使用须按所在机构规范披露 AI 辅助。
+This work may not be used to ghostwrite papers or assignments presented as one's own original work, nor to fabricate experiences or data; academic use must disclose AI assistance per institutional policy.
+
+5 禁止再许可与销售 / No sublicensing or sale.
+不得出售、再许可，或纳入付费数据集、语料库、模型权重。
+No sale, sublicensing, or inclusion in paid datasets, corpora or model weights.
+
+6 无担保 / No warranty.
+按"原样"提供，不担保通过任何检测器或任何效果。
+Provided "as is", without warranty of passing any detector or any effect.
+
+7 终止 / Termination.
+违反任一条款，许可自动终止，须停止使用并删除全部副本。
+Any breach terminates this license automatically; you must cease use and delete all copies.
+
+8 信号 / Signals.
+本仓库附 ai.txt 与 README 声明，表达拒绝 AI 训练与抓取之意图；该等信号为最佳努力，不减免第 2 条之合同约束。
+This repository includes ai.txt and README notices expressing refusal of AI training and scraping; such signals are best-effort and do not relieve the contractual restriction in clause 2.

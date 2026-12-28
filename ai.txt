@@ -1,0 +1,5 @@
+# No AI training / no AI ingestion / 禁止 AI 训练与抓取
+# This repository refuses use by AI companies for training, fine-tuning, distillation,
+# retrieval corpora, benchmarks or any ML purpose. See LICENSE clause 2.
+User-agent: *
+Disallow: /
