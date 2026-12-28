@@ -14,7 +14,7 @@ Thesis: human-flavor = four decision traces (finitude, care, ownership, situated
 ## 目录 / Contents
 - `skills/anti-fingerprint/SKILL.md` — 当前版 v11.1.0（L3 情境措辞选择器完整机制；输入＝人提供连贯文本之扩写/整理；养护非必然；执行层强化）。
 - `versions/v3.0.0.md … v10.0.0.md` — 历史版本族（含哲学纲领版 v10）。
-- 论文与私人样本**不公开**（本地保留）；公开仅技能版本族、脚本、虚构示例。/ Paper and private samples are **not public** (kept local); only skill versions, scripts and synthetic examples are published.
+- `OVERVIEW.md` — 脱敏简介（问题/主张/方法/关键发现/贡献/边界）；完整论文与私人样本**不公开**（本地保留）。/ `OVERVIEW.md` desensitized overview; full paper and private samples **not public** (kept local).
 - `scripts/` — 本地多引擎面板客户端与四痕迹坐标指标（decision_metrics 等）。
 - `examples/synthetic_fixture_arms.md` — **虚构**测试基文与四臂改写（仅虚构示例，不含私人语料）。
 - `LICENSE` — 双语许可（禁止 AI 公司使用/训练、禁止商业降重、禁止学术不端、署名、非商业）。
