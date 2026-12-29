@@ -1,5 +1,8 @@
 # four-traces-human-flavor · 四痕迹人味写作技能
 
+> **维护声明**：目前以作者能力，很难进一步优化，故本仓库只做维护（修错／一致性／边界），不做功能演进。如有建议，欢迎邮件联系：**13310511741@163.com**。
+> **Maintenance notice**: Given the author's current ability, further optimization is difficult; this repository is maintenance-only (fixes / consistency / boundaries), with no feature evolution. Suggestions welcome via email: **13310511741@163.com**.
+
 > **No AI training / 禁止 AI 训练**：本仓库拒绝任何 AI 公司用于训练/微调/蒸馏/语料/基准或任何机器学习目的（LICENSE 第 2 条）。
 > **No AI training**: this repository refuses any AI-company use for training, fine-tuning, distillation, corpora, benchmarks or any ML purpose (LICENSE clause 2).
 
