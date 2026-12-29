@@ -12,7 +12,8 @@ A family of writing-habit skill versions + a local controlled-experiment paper +
 Thesis: human-flavor = four decision traces (finitude, care, ownership, situated appropriateness); acceptance = distance to real-human coordinates + author read-feel; AI detectors are instrument readings only, not the objective.
 
 ## 目录 / Contents
-- `skills/anti-fingerprint/SKILL.md` — 当前版 v11.2.0（L3 选择器＋ordinal 诚实化；语域×在乎形态边界；人源输入契约；养护非必然；测量偏科声明）。
+- `skills/anti-fingerprint/SKILL.md` — 当前版 v11.3.0（**写作档案制度八档·无档不启用**；L3 选择器＋ordinal 诚实化；语域×在乎形态边界；人源输入契约；测量偏科声明）。
+- `examples/writing_archive_template.md` — 写作档案八档模板（建立/回灌/漂移/断档停用检查表）。
 - `versions/v3.0.0.md … v10.0.0.md` — 历史版本族（含哲学纲领版 v10）。
 - `OVERVIEW.md` — 脱敏简介（问题/主张/方法/关键发现/贡献/边界）；完整论文与私人样本**不公开**（本地保留）。/ `OVERVIEW.md` desensitized overview; full paper and private samples **not public** (kept local).
 - `scripts/` — 本地多引擎面板客户端与四痕迹坐标指标（decision_metrics 等）。
