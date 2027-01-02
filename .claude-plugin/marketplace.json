@@ -1,0 +1,15 @@
+{
+  "name": "four-traces-human-flavor",
+  "owner": {
+    "name": "fcyl0801",
+    "email": "fcyl0801@users.noreply.github.com"
+  },
+  "plugins": [
+    {
+      "name": "anti-fingerprint",
+      "source": "./plugins/anti-fingerprint",
+      "description": "中文写作习惯说明书：去 AI 指纹 / four-traces（v11.3.1）",
+      "version": "11.3.1"
+    }
+  ]
+}
